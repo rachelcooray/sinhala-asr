@@ -1,0 +1,10 @@
+transformers>=4.45
+datasets
+accelerate
+torch
+librosa
+soundfile
+scipy
+pandas
+matplotlib
+pytest
