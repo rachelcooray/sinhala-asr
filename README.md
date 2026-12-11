@@ -1,4 +1,4 @@
-# I Taught a Speech Model Sinhala in a Weekend
+# Sinhala Speech Recognition in a Weekend
 
 A reproducible Sinhala speech recognition benchmark and fine-tune on free Colab.
 
